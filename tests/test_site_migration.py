@@ -2268,3 +2268,63 @@ class TestTriedAndSkipped:
         page = self.uo(tmp_path)
         assert "has no update output from britney's last run" in page
         assert 'id="uo_skipped"' not in page
+
+
+class TestAwaitedArchitectureItems:
+    """29 Nov 2026: britney's blocked-by named "cccl-13-4/amd64", an item
+    rather than a source, and the build failed writing
+    packages/cccl-13-4/amd64.html, so nothing was published."""
+
+    def build(self, tmp_path):
+        waiting = stuck(
+            "cuda-meta-13-4",
+            reasons=["waiting"],
+            tests=[],
+            waits_for=["cccl-13-4/amd64", "cuda-cudart-13-4", "-gone/arm64"],
+        )
+        build(
+            replay([opened(waiting), opened(stuck("cccl-13-4"))]),
+            healthy(),
+            meta(**{"cccl-13-4": PackageMetadata(teams=("t",))}),
+            out=tmp_path,
+            now=NOW,
+            series="stonking",
+        )
+        return tmp_path
+
+    def test_the_build_succeeds_with_no_path_from_an_item(self, tmp_path):
+        out = self.build(tmp_path)
+        assert not (out / "packages/cccl-13-4").exists()
+        assert (out / "packages/cccl-13-4.html").exists()
+
+    def test_the_awaited_source_holds_the_upload_back(self, tmp_path):
+        out = self.build(tmp_path)
+        page = (out / "packages/cccl-13-4.html").read_text()
+        assert "cuda-meta-13-4" in page
+        assert (out / "holding/teams/t.html").exists()
+
+    def test_the_row_names_the_source_and_its_architecture(self, tmp_path):
+        out = self.build(tmp_path)
+        board = (out / "migration/index.html").read_text()
+        row = board.split('id="cuda-meta-13-4"')[1].split("</tr>")[0]
+        assert ">cccl-13-4</a>" in row
+        assert "on amd64" in row
+        assert "cccl-13-4/amd64" not in row
+
+
+def test_a_name_no_source_can_have_gets_no_page(tmp_path):
+    """Whatever slips through, one bad name must not fail the whole site."""
+    from cairn.build.site import History, package_views
+    from cairn.ingest.metadata import Snapshot
+
+    sig = stuck("a/b")
+    views = package_views([], [], [], Snapshot(), History.of([opened(sig)]))
+    assert "a/b" not in views
+
+
+def test_ownership_is_collected_for_the_awaited_source():
+    from cairn.ingest.migration import referenced_packages
+
+    sig = stuck("cuda-meta-13-4", waits_for=["cccl-13-4/amd64"], tests=[])
+    assert "cccl-13-4" in referenced_packages(sig)
+    assert "cccl-13-4/amd64" not in referenced_packages(sig)

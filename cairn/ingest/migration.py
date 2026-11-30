@@ -692,6 +692,16 @@ def _merge_depends_issues(
     ]
 
 
+def item_source(item: str) -> tuple[str, str | None]:
+    """(source, architecture) of a britney item: "src", "src/arch", or a
+    removal "-src". Britney's blocked-by and migrate-after name items, not
+    sources: on 29 Nov 2026 cuda-meta-13-4 waited for "cccl-13-4/amd64",
+    which became a page path with a slash in it and failed the build. The
+    log keeps britney's item; everything keyed by package uses this."""
+    source, _, arch = item.lstrip("-").partition("/")
+    return source, arch or None
+
+
 def referenced_packages(signal: Signal) -> set[str]:
     """Packages a migration signal names besides its own.
 
@@ -707,7 +717,7 @@ def referenced_packages(signal: Signal) -> set[str]:
         signal.payload.get("failing_tests")
         or failing_tests(payload_tests(signal.payload))
     )
-    awaited = set(signal.payload.get("waits_for") or ())
+    awaited = {item_source(i)[0] for i in signal.payload.get("waits_for") or ()}
     return (tests | awaited) - {signal.source_package}
 
 

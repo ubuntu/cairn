@@ -345,9 +345,9 @@
     {% else %}<p class="cairn-attempt u-no-margin--bottom">Britney says it will attempt the migration. Its update output has no record of the attempt, so what happened is not known. <a href="{{ root }}migration/update-output.html#how_to_read">Learn more</a></p>{% endif %}
     {% elif reason == "waiting" and row.waits_for %}
     <ul class="cairn-tests">
-      {% for name in row.waits_for %}
+      {% for name, arch in row.awaited %}
       <li>{% if name in stuck_by_package %}<a href="{{ root }}{{ stuck_by_package[name].page }}#{{ stuck_by_package[name].anchor }}">{{ name }}</a>
-        {% else %}{{ ext("https://launchpad.net/ubuntu/+source/" ~ name, name) }}{% endif %}</li>
+        {% else %}{{ ext("https://launchpad.net/ubuntu/+source/" ~ name, name) }}{% endif %}{% if arch %} <span class="cairn-test-version">on {{ arch }}</span>{% endif %}</li>
       {% endfor %}
     </ul>
     {% endif %}
