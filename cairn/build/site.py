@@ -11,6 +11,8 @@ swapping the provider later touches this module only.
 from __future__ import annotations
 
 import hashlib
+import logging
+import re
 import shutil
 from collections.abc import Iterable, Mapping
 from dataclasses import dataclass, field
@@ -38,7 +40,14 @@ from cairn.core.rules import severity
 from cairn.ingest.base import DEVELOPMENT_KINDS, Kind
 from cairn.ingest.merges import has_ubuntu_delta, upstream_release
 from cairn.ingest.metadata import PackageMetadata, Snapshot
-from cairn.ingest.migration import FAILED, failing_tests, payload_tests
+from cairn.ingest.migration import (
+    FAILED,
+    failing_tests,
+    item_source,
+    payload_tests,
+)
+
+log = logging.getLogger(__name__)
 
 TEMPLATES = Path(__file__).parent / "templates"
 ASSETS = Path(__file__).parent / "assets"
@@ -505,6 +514,12 @@ class StuckRow:
     auto_synced: bool = False
     # Britney tried it and backed out (reason breaks_installs).
     attempts: tuple[Attempt, ...] = ()
+
+    @property
+    def awaited(self) -> tuple[tuple[str, str | None], ...]:
+        """(source, architecture) for each item it waits for: britney names
+        items, such as "cccl-13-4/amd64", not sources."""
+        return tuple(item_source(item) for item in self.waits_for)
 
     @property
     def broken_sources(self) -> tuple[str, ...]:
@@ -1653,8 +1668,8 @@ def waiting_for(stuck: Iterable[StuckRow]) -> dict[str, list[StuckRow]]:
     """
     found: dict[str, list[StuckRow]] = {}
     for row in stuck:
-        for name in row.waits_for:
-            if name != row.package:
+        for name, _ in row.awaited:
+            if name != row.package and row not in found.get(name, ()):
                 found.setdefault(name, []).append(row)
     return found
 
@@ -1826,6 +1841,11 @@ class PackageView:
         )
 
 
+# The characters Debian allows in a source package name (policy 5.6.1),
+# none of which can break a path. Length is not checked: only the path is.
+SOURCE_NAME = re.compile(r"^[a-z0-9][a-z0-9+.-]*$")
+
+
 def package_href(name: str) -> str:
     """A package's own page, relative to the site root. Debian source names
     are [a-z0-9][a-z0-9+.-]*, all safe in a path."""
@@ -1860,6 +1880,13 @@ def package_views(
     taken = {r.package for r in grabs.merges} | grabs.stuck_names if grabs else set()
     names = set(history.by_package) | set(merges) | set(stucks)
     names |= set(blocked) | set(waiting) | set(unbuilt) | set(needing)
+    # Degrade to data, never crash (AGENTS.md section 7): a name no source
+    # package can have would be a broken path, and one such name failed the
+    # whole build on 29 Nov 2026 ("cccl-13-4/amd64"). Skip its page, say so.
+    bad = {name for name in names if not SOURCE_NAME.match(name)}
+    for name in sorted(bad):
+        log.warning("no package page for %r: not a source package name", name)
+    names -= bad
     return {
         name: PackageView(
             name=name,
