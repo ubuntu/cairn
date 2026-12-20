@@ -5,7 +5,7 @@
   "nadzeya-s": "nadzeya",
   "superm1-m": "superm1"
  },
- "collected_at": "2026-12-20T11:21:52.402791+00:00",
+ "collected_at": "2026-12-20T20:55:41.795323+00:00",
  "packages": {
   "2048-qt": {
    "debian_uploaded": null,
@@ -3665,6 +3665,14 @@
    "package_sets": [],
    "publications": [
     {
+     "auto_synced": true,
+     "pocket": "Proposed",
+     "published": "2026-12-20T17:10:15.149429+00:00",
+     "signer": null,
+     "uploader": "debian-med",
+     "version": "4.0.5-2"
+    },
+    {
      "pocket": "Release",
      "published": "2026-12-11T04:48:38.267036+00:00",
      "signer": null,
@@ -3672,7 +3680,7 @@
      "version": "4.0.5-1"
     }
    ],
-   "published": "2026-12-11T04:48:38.267036+00:00",
+   "published": "2026-12-20T17:10:15.149429+00:00",
    "teams": [],
    "uploader": "debian-med"
   },
@@ -5457,6 +5465,13 @@
    ],
    "publications": [
     {
+     "pocket": "Proposed",
+     "published": "2026-12-20T14:29:09.544473+00:00",
+     "signer": "rikmills",
+     "uploader": "rikmills",
+     "version": "1:26.08.3-0ubuntu2"
+    },
+    {
      "pocket": "Release",
      "published": "2026-11-24T00:50:38.538169+00:00",
      "signer": "rikmills",
@@ -5464,7 +5479,7 @@
      "version": "1:26.08.3-0ubuntu1"
     }
    ],
-   "published": "2026-11-24T00:50:38.538169+00:00",
+   "published": "2026-12-20T14:29:09.544473+00:00",
    "teams": [
     "kubuntu-bugs"
    ],
@@ -7938,6 +7953,29 @@
    "teams": [],
    "uploader": null
   },
+  "cpupower-gui": {
+   "debian_uploaded": "2026-12-20T10:11:26+00:00",
+   "package_sets": [],
+   "publications": [
+    {
+     "pocket": "Proposed",
+     "published": "2026-12-20T10:57:10.266450+00:00",
+     "signer": "rikmills",
+     "uploader": "steelf",
+     "version": "1.0.0-6ubuntu5"
+    },
+    {
+     "pocket": "Release",
+     "published": "2026-10-15T14:40:17.721693+00:00",
+     "signer": "eeickmeyer",
+     "uploader": "eeickmeyer",
+     "version": "1.0.0-6ubuntu4"
+    }
+   ],
+   "published": "2026-12-20T10:57:10.266450+00:00",
+   "teams": [],
+   "uploader": "steelf"
+  },
   "cracklib2": {
    "debian_uploaded": null,
    "package_sets": [
@@ -8234,10 +8272,10 @@
     {
      "auto_synced": true,
      "pocket": "Proposed",
-     "published": "2026-11-07T21:45:47.716211+00:00",
+     "published": "2026-12-20T17:10:19.093379+00:00",
      "signer": null,
-     "uploader": "kmr",
-     "version": "7.0.0-1"
+     "uploader": "debian-med",
+     "version": "7.2.0-1"
     },
     {
      "pocket": "Release",
@@ -8247,9 +8285,9 @@
      "version": "6.0.2-7"
     }
    ],
-   "published": "2026-11-07T21:45:47.716211+00:00",
+   "published": "2026-12-20T17:10:19.093379+00:00",
    "teams": [],
-   "uploader": "kmr"
+   "uploader": "debian-med"
   },
   "cuda-cccl-13-1": {
    "debian_uploaded": null,
@@ -16850,10 +16888,10 @@
     {
      "auto_synced": true,
      "pocket": "Proposed",
-     "published": "2026-12-01T17:03:53.211816+00:00",
+     "published": "2026-12-20T17:10:25.812335+00:00",
      "signer": null,
      "uploader": "debian-science-maintainers-lists",
-     "version": "2.0.1-14"
+     "version": "2.1.0-1"
     },
     {
      "pocket": "Release",
@@ -16863,7 +16901,7 @@
      "version": "2.0.1-13"
     }
    ],
-   "published": "2026-12-01T17:03:53.211816+00:00",
+   "published": "2026-12-20T17:10:25.812335+00:00",
    "teams": [],
    "uploader": "debian-science-maintainers-lists"
   },
@@ -17567,6 +17605,22 @@
    "teams": [],
    "uploader": null
   },
+  "gammaray": {
+   "debian_uploaded": "2026-12-20T09:08:21+00:00",
+   "package_sets": [],
+   "publications": [
+    {
+     "pocket": "Release",
+     "published": "2026-11-12T03:14:23.641360+00:00",
+     "signer": "rikmills",
+     "uploader": "rikmills",
+     "version": "3.4.1-1ubuntu1"
+    }
+   ],
+   "published": "2026-11-12T03:14:23.641360+00:00",
+   "teams": [],
+   "uploader": "rikmills"
+  },
   "ganglia": {
    "debian_uploaded": "2026-10-14T15:09:41+00:00",
    "package_sets": [],
@@ -17582,6 +17636,22 @@
    "published": "2026-10-15T14:40:17.721693+00:00",
    "teams": [],
    "uploader": "rroessler"
+  },
+  "gap-io": {
+   "debian_uploaded": "2026-12-20T13:06:06+00:00",
+   "package_sets": [],
+   "publications": [
+    {
+     "pocket": "Release",
+     "published": "2026-11-02T16:50:43.427654+00:00",
+     "signer": "costamagnagianfranco",
+     "uploader": "costamagnagianfranco",
+     "version": "4.11.0+ds-1ubuntu1"
+    }
+   ],
+   "published": "2026-11-02T16:50:43.427654+00:00",
+   "teams": [],
+   "uploader": "costamagnagianfranco"
   },
   "gap-polycyclic": {
    "debian_uploaded": null,
@@ -18585,10 +18655,10 @@
     {
      "auto_synced": true,
      "pocket": "Proposed",
-     "published": "2026-12-01T17:04:56.666659+00:00",
+     "published": "2026-12-20T17:10:28.215986+00:00",
      "signer": null,
      "uploader": "team+python",
-     "version": "0.21.0~rc0-2"
+     "version": "0.21.0-1"
     },
     {
      "pocket": "Release",
@@ -18598,7 +18668,7 @@
      "version": "0.18.4-1"
     }
    ],
-   "published": "2026-12-01T17:04:56.666659+00:00",
+   "published": "2026-12-20T17:10:28.215986+00:00",
    "teams": [],
    "uploader": "team+python"
   },
@@ -21750,6 +21820,14 @@
    "package_sets": [],
    "publications": [
     {
+     "auto_synced": true,
+     "pocket": "Proposed",
+     "published": "2026-12-20T17:10:33.208813+00:00",
+     "signer": null,
+     "uploader": "team+pkg-go",
+     "version": "1.17.2-1"
+    },
+    {
      "pocket": "Release",
      "published": "2026-10-15T14:40:17.721693+00:00",
      "signer": null,
@@ -21757,7 +21835,7 @@
      "version": "1.16.1-3"
     }
    ],
-   "published": "2026-10-15T14:40:17.721693+00:00",
+   "published": "2026-12-20T17:10:33.208813+00:00",
    "teams": [],
    "uploader": "team+pkg-go"
   },
@@ -25408,10 +25486,10 @@
    "publications": [
     {
      "pocket": "Proposed",
-     "published": "2026-12-18T16:40:09.625337+00:00",
+     "published": "2026-12-20T13:28:11.815903+00:00",
      "signer": "costamagnagianfranco",
      "uploader": "costamagnagianfranco",
-     "version": "1.0.6-1build2"
+     "version": "1.0.6-1build3"
     },
     {
      "pocket": "Release",
@@ -25421,7 +25499,7 @@
      "version": "1.0.6-1build1"
     }
    ],
-   "published": "2026-12-18T16:40:09.625337+00:00",
+   "published": "2026-12-20T13:28:11.815903+00:00",
    "teams": [],
    "uploader": "costamagnagianfranco"
   },
@@ -26684,10 +26762,10 @@
    "publications": [
     {
      "pocket": "Proposed",
-     "published": "2026-12-19T07:58:11.671956+00:00",
+     "published": "2026-12-20T13:40:10.101061+00:00",
      "signer": "costamagnagianfranco",
      "uploader": "costamagnagianfranco",
-     "version": "1.6.4.0-1build2"
+     "version": "1.6.4.0-1build3"
     },
     {
      "pocket": "Release",
@@ -26697,7 +26775,7 @@
      "version": "1.6.4.0-1build1"
     }
    ],
-   "published": "2026-12-19T07:58:11.671956+00:00",
+   "published": "2026-12-20T13:40:10.101061+00:00",
    "teams": [],
    "uploader": "costamagnagianfranco"
   },
@@ -29012,10 +29090,10 @@
    "publications": [
     {
      "pocket": "Proposed",
-     "published": "2026-12-18T16:46:13.140074+00:00",
+     "published": "2026-12-20T13:31:09.883859+00:00",
      "signer": "costamagnagianfranco",
      "uploader": "costamagnagianfranco",
-     "version": "0.6.4.0-1build1"
+     "version": "0.6.4.0-1build2"
     },
     {
      "pocket": "Release",
@@ -29025,7 +29103,7 @@
      "version": "0.6.3.2-1"
     }
    ],
-   "published": "2026-12-18T16:46:13.140074+00:00",
+   "published": "2026-12-20T13:31:09.883859+00:00",
    "teams": [],
    "uploader": "costamagnagianfranco"
   },
@@ -29307,10 +29385,10 @@
    "publications": [
     {
      "pocket": "Proposed",
-     "published": "2026-12-19T07:53:17.405254+00:00",
+     "published": "2026-12-20T13:31:13.057475+00:00",
      "signer": "costamagnagianfranco",
      "uploader": "costamagnagianfranco",
-     "version": "0.2.5.4-3build3"
+     "version": "0.2.5.4-3build4"
     },
     {
      "pocket": "Release",
@@ -29320,7 +29398,7 @@
      "version": "0.2.5.4-3build1"
     }
    ],
-   "published": "2026-12-19T07:53:17.405254+00:00",
+   "published": "2026-12-20T13:31:13.057475+00:00",
    "teams": [],
    "uploader": "costamagnagianfranco"
   },
@@ -29751,10 +29829,10 @@
    "publications": [
     {
      "pocket": "Proposed",
-     "published": "2026-12-19T08:01:15.291697+00:00",
+     "published": "2026-12-20T13:40:13.137161+00:00",
      "signer": "costamagnagianfranco",
      "uploader": "costamagnagianfranco",
-     "version": "2.5.0-1build1"
+     "version": "2.5.0-1build2"
     },
     {
      "pocket": "Release",
@@ -29764,7 +29842,7 @@
      "version": "2.5.0-1"
     }
    ],
-   "published": "2026-12-19T08:01:15.291697+00:00",
+   "published": "2026-12-20T13:40:13.137161+00:00",
    "teams": [],
    "uploader": "costamagnagianfranco"
   },
@@ -29774,10 +29852,10 @@
    "publications": [
     {
      "pocket": "Proposed",
-     "published": "2026-12-18T16:48:10.216270+00:00",
+     "published": "2026-12-20T13:34:09.209359+00:00",
      "signer": "costamagnagianfranco",
      "uploader": "costamagnagianfranco",
-     "version": "2.3.2.1-1build1"
+     "version": "2.3.2.1-1build2"
     },
     {
      "pocket": "Release",
@@ -29787,7 +29865,7 @@
      "version": "2.3.1.1-2build1"
     }
    ],
-   "published": "2026-12-18T16:48:10.216270+00:00",
+   "published": "2026-12-20T13:34:09.209359+00:00",
    "teams": [],
    "uploader": "costamagnagianfranco"
   },
@@ -29914,10 +29992,10 @@
    "publications": [
     {
      "pocket": "Proposed",
-     "published": "2026-12-18T16:50:10.229920+00:00",
+     "published": "2026-12-20T13:35:10.209217+00:00",
      "signer": "costamagnagianfranco",
      "uploader": "costamagnagianfranco",
-     "version": "1.2.0-1build1"
+     "version": "1.2.0-1build2"
     },
     {
      "pocket": "Release",
@@ -29927,7 +30005,7 @@
      "version": "1.2.0-1"
     }
    ],
-   "published": "2026-12-18T16:50:10.229920+00:00",
+   "published": "2026-12-20T13:35:10.209217+00:00",
    "teams": [],
    "uploader": "costamagnagianfranco"
   },
@@ -29937,10 +30015,10 @@
    "publications": [
     {
      "pocket": "Proposed",
-     "published": "2026-12-18T16:52:10.111644+00:00",
+     "published": "2026-12-20T13:39:09.753000+00:00",
      "signer": "costamagnagianfranco",
      "uploader": "costamagnagianfranco",
-     "version": "1.3.0-1build1"
+     "version": "1.3.0-1build2"
     },
     {
      "pocket": "Release",
@@ -29950,7 +30028,7 @@
      "version": "1.3.0-1"
     }
    ],
-   "published": "2026-12-18T16:52:10.111644+00:00",
+   "published": "2026-12-20T13:39:09.753000+00:00",
    "teams": [],
    "uploader": "costamagnagianfranco"
   },
@@ -29960,10 +30038,10 @@
    "publications": [
     {
      "pocket": "Proposed",
-     "published": "2026-12-18T16:52:13.267420+00:00",
+     "published": "2026-12-20T13:39:12.307557+00:00",
      "signer": "costamagnagianfranco",
      "uploader": "costamagnagianfranco",
-     "version": "1.2.0-1build2"
+     "version": "1.2.0-1build3"
     },
     {
      "pocket": "Release",
@@ -29973,7 +30051,7 @@
      "version": "1.2.0-1build1"
     }
    ],
-   "published": "2026-12-18T16:52:13.267420+00:00",
+   "published": "2026-12-20T13:39:12.307557+00:00",
    "teams": [],
    "uploader": "costamagnagianfranco"
   },
@@ -29983,10 +30061,10 @@
    "publications": [
     {
      "pocket": "Proposed",
-     "published": "2026-12-18T16:52:15.397739+00:00",
+     "published": "2026-12-20T13:39:13.884414+00:00",
      "signer": "costamagnagianfranco",
      "uploader": "costamagnagianfranco",
-     "version": "1.2.0.1-1build1"
+     "version": "1.2.0.1-1build2"
     },
     {
      "pocket": "Release",
@@ -29996,7 +30074,7 @@
      "version": "1.2.0.1-1"
     }
    ],
-   "published": "2026-12-18T16:52:15.397739+00:00",
+   "published": "2026-12-20T13:39:13.884414+00:00",
    "teams": [],
    "uploader": "costamagnagianfranco"
   },
@@ -30006,10 +30084,10 @@
    "publications": [
     {
      "pocket": "Proposed",
-     "published": "2026-12-19T08:01:19.614227+00:00",
+     "published": "2026-12-20T13:40:15.213769+00:00",
      "signer": "costamagnagianfranco",
      "uploader": "costamagnagianfranco",
-     "version": "1.2.1-2build1"
+     "version": "1.2.1-2build2"
     },
     {
      "pocket": "Release",
@@ -30019,7 +30097,7 @@
      "version": "1.2.1-1"
     }
    ],
-   "published": "2026-12-19T08:01:19.614227+00:00",
+   "published": "2026-12-20T13:40:15.213769+00:00",
    "teams": [],
    "uploader": "costamagnagianfranco"
   },
@@ -30052,10 +30130,10 @@
    "publications": [
     {
      "pocket": "Proposed",
-     "published": "2026-12-18T11:50:41.650276+00:00",
+     "published": "2026-12-20T13:22:10.126557+00:00",
      "signer": "costamagnagianfranco",
      "uploader": "costamagnagianfranco",
-     "version": "2.4.1-1build3"
+     "version": "2.4.1-1build4"
     },
     {
      "pocket": "Release",
@@ -30065,7 +30143,7 @@
      "version": "2.4.1-1build1"
     }
    ],
-   "published": "2026-12-18T11:50:41.650276+00:00",
+   "published": "2026-12-20T13:22:10.126557+00:00",
    "teams": [],
    "uploader": "costamagnagianfranco"
   },
@@ -31779,10 +31857,10 @@
    "publications": [
     {
      "pocket": "Proposed",
-     "published": "2026-12-19T08:03:11.370415+00:00",
+     "published": "2026-12-20T13:41:10.168436+00:00",
      "signer": "costamagnagianfranco",
      "uploader": "costamagnagianfranco",
-     "version": "1.23.3-1build1"
+     "version": "1.23.3-1build2"
     },
     {
      "pocket": "Release",
@@ -31792,7 +31870,7 @@
      "version": "1.23.2-1build1"
     }
    ],
-   "published": "2026-12-19T08:03:11.370415+00:00",
+   "published": "2026-12-20T13:41:10.168436+00:00",
    "teams": [],
    "uploader": "costamagnagianfranco"
   },
@@ -31825,10 +31903,10 @@
    "publications": [
     {
      "pocket": "Proposed",
-     "published": "2026-12-18T11:50:52.387087+00:00",
+     "published": "2026-12-20T13:25:10.264837+00:00",
      "signer": "costamagnagianfranco",
      "uploader": "costamagnagianfranco",
-     "version": "0.13.2-4build2"
+     "version": "0.13.2-4build3"
     },
     {
      "pocket": "Release",
@@ -31838,7 +31916,7 @@
      "version": "0.13.2-4"
     }
    ],
-   "published": "2026-12-18T11:50:52.387087+00:00",
+   "published": "2026-12-20T13:25:10.264837+00:00",
    "teams": [],
    "uploader": "costamagnagianfranco"
   },
@@ -33358,10 +33436,10 @@
    "publications": [
     {
      "pocket": "Proposed",
-     "published": "2026-12-19T08:07:14.010530+00:00",
+     "published": "2026-12-20T13:41:12.674356+00:00",
      "signer": "costamagnagianfranco",
      "uploader": "costamagnagianfranco",
-     "version": "2.1.11.0-1build1"
+     "version": "2.1.11.0-1build2"
     },
     {
      "pocket": "Release",
@@ -33371,7 +33449,7 @@
      "version": "2.1.11.0-1"
     }
    ],
-   "published": "2026-12-19T08:07:14.010530+00:00",
+   "published": "2026-12-20T13:41:12.674356+00:00",
    "teams": [],
    "uploader": "costamagnagianfranco"
   },
@@ -35653,10 +35731,10 @@
    "publications": [
     {
      "pocket": "Proposed",
-     "published": "2026-12-18T11:51:06.560175+00:00",
+     "published": "2026-12-20T13:28:09.316942+00:00",
      "signer": "costamagnagianfranco",
      "uploader": "costamagnagianfranco",
-     "version": "0.6.4.0-3build2"
+     "version": "0.6.4.0-3build3"
     },
     {
      "pocket": "Release",
@@ -35666,7 +35744,7 @@
      "version": "0.6.4.0-3"
     }
    ],
-   "published": "2026-12-18T11:51:06.560175+00:00",
+   "published": "2026-12-20T13:28:09.316942+00:00",
    "teams": [],
    "uploader": "costamagnagianfranco"
   },
@@ -42516,17 +42594,16 @@
    "package_sets": [],
    "publications": [
     {
-     "auto_synced": true,
      "pocket": "Proposed",
-     "published": "2026-12-19T23:13:24.291954+00:00",
-     "signer": null,
-     "uploader": "nicolws",
-     "version": "2.1.0~pre2+ds2-1"
+     "published": "2026-12-20T11:14:11.025586+00:00",
+     "signer": "jbicha",
+     "uploader": "jbicha",
+     "version": "2.1.0~pre2+ds2-1build1"
     }
    ],
-   "published": "2026-12-19T23:13:24.291954+00:00",
+   "published": "2026-12-20T11:14:11.025586+00:00",
    "teams": [],
-   "uploader": "nicolws"
+   "uploader": "jbicha"
   },
   "jemalloc": {
    "debian_uploaded": null,
@@ -46502,6 +46579,13 @@
    ],
    "publications": [
     {
+     "pocket": "Proposed",
+     "published": "2026-12-20T12:18:10.702487+00:00",
+     "signer": "rikmills",
+     "uploader": "rikmills",
+     "version": "26.08.3-0ubuntu2"
+    },
+    {
      "pocket": "Release",
      "published": "2026-11-12T03:15:59.258396+00:00",
      "signer": "rikmills",
@@ -46509,7 +46593,7 @@
      "version": "26.08.3-0ubuntu1"
     }
    ],
-   "published": "2026-11-12T03:15:59.258396+00:00",
+   "published": "2026-12-20T12:18:10.702487+00:00",
    "teams": [],
    "uploader": "rikmills"
   },
@@ -47197,10 +47281,10 @@
    "publications": [
     {
      "pocket": "Proposed",
-     "published": "2026-12-08T23:11:10.527116+00:00",
+     "published": "2026-12-20T12:14:10.430840+00:00",
      "signer": "rikmills",
      "uploader": "rikmills",
-     "version": "4:26.08.3-0ubuntu2"
+     "version": "4:26.08.3-0ubuntu3"
     },
     {
      "pocket": "Release",
@@ -47210,7 +47294,7 @@
      "version": "4:26.08.3-0ubuntu1"
     }
    ],
-   "published": "2026-12-08T23:11:10.527116+00:00",
+   "published": "2026-12-20T12:14:10.430840+00:00",
    "teams": [
     "kubuntu-bugs"
    ],
@@ -54095,10 +54179,10 @@
     {
      "auto_synced": true,
      "pocket": "Proposed",
-     "published": "2026-12-17T23:16:50.986238+00:00",
+     "published": "2026-12-20T17:10:37.480033+00:00",
      "signer": null,
      "uploader": "pkg-perl-maintainers-lists-alioth",
-     "version": "0.004-1"
+     "version": "0.005-1"
     },
     {
      "pocket": "Release",
@@ -54108,7 +54192,7 @@
      "version": "0.002-7"
     }
    ],
-   "published": "2026-12-17T23:16:50.986238+00:00",
+   "published": "2026-12-20T17:10:37.480033+00:00",
    "teams": [],
    "uploader": "pkg-perl-maintainers-lists-alioth"
   },
@@ -69778,14 +69862,22 @@
    "uploader": "ginggs"
   },
   "lxqt-config": {
-   "debian_uploaded": null,
+   "debian_uploaded": "2026-12-20T10:10:53+00:00",
    "package_sets": [
     "lubuntu"
    ],
-   "publications": [],
-   "published": null,
+   "publications": [
+    {
+     "pocket": "Release",
+     "published": "2026-12-16T09:44:20.532827+00:00",
+     "signer": "arraybolt3",
+     "uploader": "tsimonq2",
+     "version": "2.5.0-0ubuntu1"
+    }
+   ],
+   "published": "2026-12-16T09:44:20.532827+00:00",
    "teams": [],
-   "uploader": null
+   "uploader": "tsimonq2"
   },
   "lxqt-globalkeys": {
    "debian_uploaded": "2026-12-14T07:05:14+00:00",
@@ -69906,14 +69998,22 @@
    "uploader": "tsimonq2"
   },
   "lxqt-powermanagement": {
-   "debian_uploaded": null,
+   "debian_uploaded": "2026-12-20T12:50:19+00:00",
    "package_sets": [
     "lubuntu"
    ],
-   "publications": [],
-   "published": null,
+   "publications": [
+    {
+     "pocket": "Release",
+     "published": "2026-12-17T01:23:13.549745+00:00",
+     "signer": "arraybolt3",
+     "uploader": "tsimonq2",
+     "version": "2.5.0-0ubuntu1"
+    }
+   ],
+   "published": "2026-12-17T01:23:13.549745+00:00",
    "teams": [],
-   "uploader": null
+   "uploader": "tsimonq2"
   },
   "lxqt-qtplugin": {
    "debian_uploaded": "2026-12-14T10:51:07+00:00",
@@ -70669,6 +70769,22 @@
    "published": null,
    "teams": [],
    "uploader": null
+  },
+  "mariadb-connector-odbc": {
+   "debian_uploaded": "2026-12-20T11:39:52+00:00",
+   "package_sets": [],
+   "publications": [
+    {
+     "pocket": "Release",
+     "published": "2026-10-15T14:40:17.721693+00:00",
+     "signer": "lvoytek",
+     "uploader": "lvoytek",
+     "version": "3.2.9-1ubuntu1"
+    }
+   ],
+   "published": "2026-10-15T14:40:17.721693+00:00",
+   "teams": [],
+   "uploader": "lvoytek"
   },
   "marisa": {
    "debian_uploaded": null,
@@ -80880,10 +80996,10 @@
     {
      "auto_synced": true,
      "pocket": "Proposed",
-     "published": "2026-12-18T23:14:40.478059+00:00",
+     "published": "2026-12-20T11:09:20.798920+00:00",
      "signer": null,
      "uploader": "openjdk-17",
-     "version": "17.0.22~5ea-2"
+     "version": "17.0.22~5ea-3"
     },
     {
      "pocket": "Release",
@@ -80893,7 +81009,7 @@
      "version": "17.0.21.1+2-1"
     }
    ],
-   "published": "2026-12-18T23:14:40.478059+00:00",
+   "published": "2026-12-20T11:09:20.798920+00:00",
    "teams": [
     "foundations-bugs"
    ],
@@ -93577,6 +93693,13 @@
    "package_sets": [],
    "publications": [
     {
+     "pocket": "Proposed",
+     "published": "2026-12-20T16:03:09.344368+00:00",
+     "signer": "finnrg",
+     "uploader": "finnrg",
+     "version": "7.9.3.1+~cs7.9.3.1-2ubuntu2"
+    },
+    {
      "pocket": "Release",
      "published": "2026-12-04T17:19:07.120619+00:00",
      "signer": "costamagnagianfranco",
@@ -93584,9 +93707,9 @@
      "version": "7.9.3.1+~cs7.9.3.1-2ubuntu1"
     }
    ],
-   "published": "2026-12-04T17:19:07.120619+00:00",
+   "published": "2026-12-20T16:03:09.344368+00:00",
    "teams": [],
-   "uploader": "costamagnagianfranco"
+   "uploader": "finnrg"
   },
   "python-octavia-lib": {
    "debian_uploaded": "2026-09-20T19:50:14+00:00",
@@ -97535,10 +97658,10 @@
    "publications": [
     {
      "pocket": "Proposed",
-     "published": "2026-12-07T18:09:10.494817+00:00",
+     "published": "2026-12-20T11:14:14.194057+00:00",
      "signer": "jbicha",
      "uploader": "jbicha",
-     "version": "6.11.2-2build1"
+     "version": "6.11.2-2build2"
     },
     {
      "pocket": "Release",
@@ -97548,7 +97671,7 @@
      "version": "6.11.2-2"
     }
    ],
-   "published": "2026-12-07T18:09:10.494817+00:00",
+   "published": "2026-12-20T11:14:14.194057+00:00",
    "teams": [],
    "uploader": "jbicha"
   },
@@ -97677,6 +97800,22 @@
    "published": null,
    "teams": [],
    "uploader": null
+  },
+  "qterminal": {
+   "debian_uploaded": "2026-12-20T11:37:12+00:00",
+   "package_sets": [],
+   "publications": [
+    {
+     "pocket": "Release",
+     "published": "2026-12-16T21:36:01.839482+00:00",
+     "signer": "arraybolt3",
+     "uploader": "tsimonq2",
+     "version": "2.5.0-0ubuntu1"
+    }
+   ],
+   "published": "2026-12-16T21:36:01.839482+00:00",
+   "teams": [],
+   "uploader": "tsimonq2"
   },
   "qtermwidget": {
    "debian_uploaded": "2026-12-18T22:50:04+00:00",
@@ -99252,6 +99391,14 @@
    "package_sets": [],
    "publications": [
     {
+     "auto_synced": true,
+     "pocket": "Proposed",
+     "published": "2026-12-20T11:09:31.426418+00:00",
+     "signer": null,
+     "uploader": "r-pkg-team",
+     "version": "1.62.0+dfsg-1"
+    },
+    {
      "pocket": "Release",
      "published": "2026-10-15T14:40:17.721693+00:00",
      "signer": null,
@@ -99259,7 +99406,7 @@
      "version": "1.60.0+ds-1"
     }
    ],
-   "published": "2026-10-15T14:40:17.721693+00:00",
+   "published": "2026-12-20T11:09:31.426418+00:00",
    "teams": [],
    "uploader": "r-pkg-team"
   },
@@ -101888,6 +102035,14 @@
    "package_sets": [],
    "publications": [
     {
+     "auto_synced": true,
+     "pocket": "Proposed",
+     "published": "2026-12-20T11:09:32.312358+00:00",
+     "signer": null,
+     "uploader": "r-pkg-team",
+     "version": "2.28.0+dfsg-1"
+    },
+    {
      "pocket": "Release",
      "published": "2026-12-08T17:44:14.471099+00:00",
      "signer": null,
@@ -101895,7 +102050,7 @@
      "version": "2.26.0+dfsg-1"
     }
    ],
-   "published": "2026-12-08T17:44:14.471099+00:00",
+   "published": "2026-12-20T11:09:32.312358+00:00",
    "teams": [],
    "uploader": "r-pkg-team"
   },
@@ -102264,6 +102419,14 @@
    "package_sets": [],
    "publications": [
     {
+     "auto_synced": true,
+     "pocket": "Proposed",
+     "published": "2026-12-20T11:09:32.856812+00:00",
+     "signer": null,
+     "uploader": "r-pkg-team",
+     "version": "1.32.0+dfsg-1"
+    },
+    {
      "pocket": "Release",
      "published": "2026-12-08T17:44:11.964434+00:00",
      "signer": null,
@@ -102271,7 +102434,7 @@
      "version": "1.30.1+dfsg-1"
     }
    ],
-   "published": "2026-12-08T17:44:11.964434+00:00",
+   "published": "2026-12-20T11:09:32.856812+00:00",
    "teams": [],
    "uploader": "r-pkg-team"
   },
@@ -103662,10 +103825,10 @@
     {
      "auto_synced": true,
      "pocket": "Proposed",
-     "published": "2026-12-07T20:58:37.613002+00:00",
+     "published": "2026-12-20T11:09:33.542208+00:00",
      "signer": null,
      "uploader": "re2",
-     "version": "20251105-2"
+     "version": "20261208-1"
     },
     {
      "pocket": "Release",
@@ -103675,7 +103838,7 @@
      "version": "20251105-1build2"
     }
    ],
-   "published": "2026-12-07T20:58:37.613002+00:00",
+   "published": "2026-12-20T11:09:33.542208+00:00",
    "teams": [
     "debcrafters-packages"
    ],
@@ -116008,10 +116171,10 @@
     {
      "auto_synced": true,
      "pocket": "Proposed",
-     "published": "2026-12-16T17:11:41.133418+00:00",
+     "published": "2026-12-20T17:10:51.435646+00:00",
      "signer": null,
      "uploader": "dr",
-     "version": "0.27.11+ds-1"
+     "version": "0.27.11+ds-2"
     },
     {
      "pocket": "Release",
@@ -116021,7 +116184,7 @@
      "version": "0.27.9+ds-1"
     }
    ],
-   "published": "2026-12-16T17:11:41.133418+00:00",
+   "published": "2026-12-20T17:10:51.435646+00:00",
    "teams": [],
    "uploader": "dr"
   },
@@ -117155,7 +117318,7 @@
    "uploader": "pkg-rust-maintainers-h"
   },
   "rust-just": {
-   "debian_uploaded": null,
+   "debian_uploaded": "2026-12-20T10:05:49+00:00",
    "package_sets": [],
    "publications": [
     {
@@ -120236,13 +120399,13 @@
     {
      "auto_synced": true,
      "pocket": "Proposed",
-     "published": "2026-12-17T23:18:32.108829+00:00",
+     "published": "2026-12-20T17:10:53.108907+00:00",
      "signer": null,
      "uploader": "dr",
-     "version": "0.4.1+ds-4"
+     "version": "0.4.1+ds-5"
     }
    ],
-   "published": "2026-12-17T23:18:32.108829+00:00",
+   "published": "2026-12-20T17:10:53.108907+00:00",
    "teams": [],
    "uploader": "dr"
   },
@@ -122557,10 +122720,10 @@
     {
      "auto_synced": true,
      "pocket": "Proposed",
-     "published": "2026-12-14T17:19:46.733325+00:00",
+     "published": "2026-12-20T17:10:53.641377+00:00",
      "signer": null,
      "uploader": "dr",
-     "version": "0.6.2-2"
+     "version": "0.6.2-3"
     },
     {
      "pocket": "Release",
@@ -122570,7 +122733,7 @@
      "version": "0.6.2-1"
     }
    ],
-   "published": "2026-12-14T17:19:46.733325+00:00",
+   "published": "2026-12-20T17:10:53.641377+00:00",
    "teams": [],
    "uploader": "dr"
   },
@@ -127973,14 +128136,22 @@
    "uploader": null
   },
   "screengrab": {
-   "debian_uploaded": null,
+   "debian_uploaded": "2026-12-20T11:34:15+00:00",
    "package_sets": [
     "lubuntu"
    ],
-   "publications": [],
-   "published": null,
+   "publications": [
+    {
+     "pocket": "Release",
+     "published": "2026-12-13T13:27:06.139829+00:00",
+     "signer": "arraybolt3",
+     "uploader": "tsimonq2",
+     "version": "3.3.0-0ubuntu1"
+    }
+   ],
+   "published": "2026-12-13T13:27:06.139829+00:00",
    "teams": [],
-   "uploader": null
+   "uploader": "tsimonq2"
   },
   "scribus": {
    "debian_uploaded": null,
@@ -132860,10 +133031,10 @@
    "publications": [
     {
      "pocket": "Proposed",
-     "published": "2026-12-08T23:11:50.011848+00:00",
+     "published": "2026-12-20T12:15:10.673271+00:00",
      "signer": "rikmills",
      "uploader": "rikmills",
-     "version": "4.3-1ubuntu2"
+     "version": "4.3-1ubuntu3"
     },
     {
      "pocket": "Release",
@@ -132873,7 +133044,7 @@
      "version": "4.3-1ubuntu1"
     }
    ],
-   "published": "2026-12-08T23:11:50.011848+00:00",
+   "published": "2026-12-20T12:15:10.673271+00:00",
    "teams": [],
    "uploader": "rikmills"
   },
@@ -133766,7 +133937,7 @@
    "uploader": "team+clojure"
   },
   "torchcodec": {
-   "debian_uploaded": null,
+   "debian_uploaded": "2026-12-20T06:49:02+00:00",
    "package_sets": [],
    "publications": [
     {
@@ -141163,14 +141334,24 @@
    "uploader": null
   },
   "yakuake": {
-   "debian_uploaded": null,
+   "debian_uploaded": "2026-12-20T12:20:22+00:00",
    "package_sets": [
     "kubuntu"
    ],
-   "publications": [],
-   "published": null,
-   "teams": [],
-   "uploader": null
+   "publications": [
+    {
+     "pocket": "Release",
+     "published": "2026-11-18T15:17:24.040525+00:00",
+     "signer": "rikmills",
+     "uploader": "rikmills",
+     "version": "26.08.3-0ubuntu1"
+    }
+   ],
+   "published": "2026-11-18T15:17:24.040525+00:00",
+   "teams": [
+    "kubuntu-bugs"
+   ],
+   "uploader": "rikmills"
   },
   "yaml-cpp": {
    "debian_uploaded": null,
